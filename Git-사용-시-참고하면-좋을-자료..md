@@ -1,2 +1,1 @@
-<Git Book>
-http://git-scm.com/book/ko/v2
+[Git Book](http://git-scm.com/book/ko/v2)
